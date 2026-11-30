@@ -1,0 +1,38 @@
+{
+  "name": "superbill-npi-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI & library for CMS NPI-1/NPI-2 Luhn checksum validation (80840 prefix), offline behavioral health/PT/OT/SLP CPT & POS code lookup, and HIPAA Safe Harbor CSV de-identification.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "superbill-npi": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "npi",
+    "luhn",
+    "cms",
+    "superbill",
+    "cpt",
+    "hipaa",
+    "safe-harbor",
+    "deidentification",
+    "healthcare",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://superbill.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/superbill-npi-cli.git"
+  }
+}

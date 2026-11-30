@@ -1,0 +1,5 @@
+service_date,patient_name,dob,member_id,street_address,phone,email,provider_npi,cpt_code,pos_code,modifier,units,fee_usd,paid_usd,notes
+2026-10-04,Jane Synthetic Doe,1988-04-12,BCBS-9928174,142 Maple Ave Apt 3B,555-234-8910,jane.doe@example.com,1234567893,90837,10,95,1,185.00,185.00,Telehealth psychotherapy session; call 555-234-8910 for follow-up
+2026-10-11,Jane Synthetic Doe,1988-04-12,BCBS-9928174,142 Maple Ave Apt 3B,555-234-8910,jane.doe@example.com,1234567893,90837,10,95,1,185.00,185.00,Routine weekly check-in
+2026-10-12,Marcus Fictional Lee,1975-11-29,AET-4410922,880 Oak Blvd,555-812-3344,m.lee@example.org,1245319599,97110,11,GP,3,135.00,135.00,Knee rehab 45 min; DOB: 11/29/1975 confirmed
+2026-10-15,Elena Sample Patel,1993-07-03,UHC-7712045,19 Pine St,555-901-4422,elena.patel@example.net,1245319599,92507,11,GN,1,150.00,150.00,Individual speech therapy session; receipt sent to elena.patel@example.net
