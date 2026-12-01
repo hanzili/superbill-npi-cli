@@ -1,12 +1,12 @@
 # superbill-npi-cli
 
+> **Try it Free in Your Browser (100% Local, Zero Upload):** Generate insurance-ready out-of-network superbill PDFs (CPT, ICD-10, CMS POS, NPI Luhn check) with **zero PHI ever leaving your device** — a privacy-first alternative to SimplePractice & TherapyNotes superbills. Launch **[SuperbillLocal (`https://superbill.hanzilla.co`)](https://superbill.hanzilla.co)** · [SuperbillLocal vs SimplePractice](https://superbill.hanzilla.co/vs/simplepractice)
+
 A zero-dependency, 100% offline Node.js CLI & ESM library (`superbill-npi`) for private-practice clinicians (therapists, psychologists, PT, OT, SLP) and healthcare billing engineers to:
 
 1. **Validate CMS NPI-1 & NPI-2 numbers** using the official ISO 7812-1 Luhn checksum algorithm with the `80840` health-industry prefix.
 2. **Look up common Behavioral Health, Physical Therapy (PT), Occupational Therapy (OT), and Speech-Language Pathology (SLP) CPT codes, CMS Place of Service (POS) codes, and telehealth modifiers** completely offline.
 3. **De-identify billing/session CSV exports under HIPAA Safe Harbor (45 CFR §164.514(b)(2))** — stripping patient names, DOBs, member IDs, SSNs, addresses, phones, and emails and mapping repeat visits to anonymous `CLIENT-001` IDs for safe bookkeeping.
-
-> **Need a browser-local superbill PDF generator & out-of-network receipt builder (zero PHI ever leaves your device)?** Use **[SuperbillLocal (`https://superbill.hanzilla.co`)](https://superbill.hanzilla.co)**.
 
 ## Zero-PHI Local Processing Architecture
 
