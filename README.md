@@ -3,7 +3,7 @@
 > **Try it Free in Your Browser (100% Local, Zero Upload):** Generate insurance-ready out-of-network superbill PDFs (CPT, ICD-10, CMS POS, NPI Luhn check) with **zero PHI ever leaving your device** — a privacy-first alternative to SimplePractice & TherapyNotes superbills. Launch **[SuperbillLocal (`https://superbill.hanzilla.co`)](https://superbill.hanzilla.co)** · [SuperbillLocal vs SimplePractice](https://superbill.hanzilla.co/vs/simplepractice)
 
 > **Need Excel/PDF workpapers for your team?** This CLI is **100% free & MIT-licensed forever**.
-> For teammates wanting browser-local Excel/PDF exports (0 bytes uploaded): **[SuperbillLocal Free Demo](https://superbill.hanzilla.co)** · **[One-Time Pack ($19, 30 exports, No Subscription)](https://buy.stripe.com/dRm8wRc6leaNbLu8OvgQE04)** · **[Firm Annual Unlimited ($199/yr, Stripe PDF Invoice)](https://buy.stripe.com/bJebJ3eetgiV02M2q7gQE05)**.
+> For teammates wanting browser-local Excel/PDF exports (0 bytes uploaded): **[SuperbillLocal Free Demo](https://superbill.hanzilla.co)** · **[Free 7-Day Firm Trial (No Card)](https://superbill.hanzilla.co/?trial=1)** · **[One-Time Pack ($19, 30 exports, No Subscription)](https://buy.stripe.com/dRm8wRc6leaNbLu8OvgQE04)** · **[Firm Annual Unlimited ($199/yr, Stripe PDF Invoice)](https://buy.stripe.com/bJebJ3eetgiV02M2q7gQE05)** · Use code **`FIRM20`** at checkout for **20% off**.
 
 A zero-dependency, 100% offline Node.js CLI & ESM library (`superbill-npi`) for private-practice clinicians (therapists, psychologists, PT, OT, SLP) and healthcare billing engineers to:
 
