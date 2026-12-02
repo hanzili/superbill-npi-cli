@@ -1,9 +1,7 @@
 # superbill-npi-cli
 
-> **Try it Free in Your Browser (100% Local, Zero Upload):** Generate insurance-ready out-of-network superbill PDFs (CPT, ICD-10, CMS POS, NPI Luhn check) with **zero PHI ever leaving your device** — a privacy-first alternative to SimplePractice & TherapyNotes superbills. Launch **[SuperbillLocal (`https://superbill.hanzilla.co`)](https://superbill.hanzilla.co)** · [SuperbillLocal vs SimplePractice](https://superbill.hanzilla.co/vs/simplepractice)
-
-> **Need Excel/PDF workpapers for your team?** This CLI is **100% free & MIT-licensed forever**.
-> For teammates wanting browser-local Excel/PDF exports (0 bytes uploaded): **[SuperbillLocal Free Demo](https://superbill.hanzilla.co)** · **[Free 7-Day Firm Trial (No Card)](https://superbill.hanzilla.co/?trial=1)** · **[One-Time Pack ($19, 30 exports, No Subscription)](https://buy.stripe.com/dRm8wRc6leaNbLu8OvgQE04)** · **[Firm Annual Unlimited ($199/yr, Stripe PDF Invoice)](https://buy.stripe.com/bJebJ3eetgiV02M2q7gQE05)** · Use code **`FIRM20`** at checkout for **20% off**.
+> **Browser Workbench (100% Local, Zero PHI Upload):** Build insurance-ready CMS-1500 Superbills & Good Faith Estimates with a live Letter-paper preview, a browser-local Practice Vault (saved provider NPI/TIN, logo, drawn signature, client roster, 1-click monthly repeat billing), and **3 clean unwatermarked multi-session PDFs free** — zero patient data ever touches a server (no HIPAA BAA needed).
+> Launch **[SuperbillLocal (`https://superbill.hanzilla.co`)](https://superbill.hanzilla.co)** · [SimplePractice Alternative](https://superbill.hanzilla.co/simplepractice-superbill-alternative) · [Free 7-Day Practice Trial](https://superbill.hanzilla.co/?trial=1) · [One-Time Pack ($19, 30 exports)](https://buy.stripe.com/dRm8wRc6leaNbLu8OvgQE04) · [Practice Unlimited ($199/yr)](https://buy.stripe.com/bJebJ3eetgiV02M2q7gQE05) (code `FIRM20` for 20% off).
 
 A zero-dependency, 100% offline Node.js CLI & ESM library (`superbill-npi`) for private-practice clinicians (therapists, psychologists, PT, OT, SLP) and healthcare billing engineers to:
 
